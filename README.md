@@ -1,45 +1,51 @@
+# Desafio Mega-Sena
 
-# Projeto 5
+Exercício em JavaScript que gera combinações aleatórias para a Mega-Sena. A quantidade solicitada deve estar entre 6 e 9; os números gerados ficam entre 1 e 60 e não se repetem dentro da combinação.
 
-README do Projeto 5. Use este documento para apresentar o propósito do projeto e explicar como instalá-lo, executá-lo e contribuir.
+> Este projeto é um exercício de programação. Os números são aleatórios e não aumentam as chances de ganhar.
 
-## Sobre o projeto
+## Requisitos
 
-Descreva aqui o que o projeto faz, para quem foi criado e qual problema busca resolver.
+- Um navegador moderno, ou Node.js para executar o script pelo terminal.
+- Não é necessário instalar dependências.
 
-## Funcionalidades
+## Como executar
 
-- Registre as principais funcionalidades disponíveis.
+### No navegador
 
-## Tecnologias
+Abra `index.html` em um navegador e consulte o console do desenvolvedor para ver as combinações geradas.
 
-Informe as linguagens, bibliotecas e ferramentas utilizadas.
+### Com Node.js
 
-## Pré-requisitos
-
-Liste os requisitos necessários para instalar e executar o projeto, incluindo versões quando relevante.
-
-## Instalação
+Na pasta do projeto, execute:
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
-cd Projeto-5
+node script.js
 ```
 
-Complete com os comandos de instalação específicos do projeto.
+O arquivo contém exemplos que imprimem combinações com 6 e 9 números e um caso inválido no console.
 
-## Uso
+## Funções disponíveis
 
-Inclua os passos para iniciar o projeto e exemplos de utilização.
+O arquivo `script.js` contém duas versões do gerador:
+
+- `gerarNumerosMegaSena(numero)`: usa um `Set` para evitar números repetidos.
+- `gerarNumerosMega(qtdnumeros)`: verifica se cada número aleatório já está no array antes de adicioná-lo.
+
+As duas funções retornam um array de números entre 1 e 60. Para quantidades fora do intervalo de 6 a 9, exibem uma mensagem no console e retornam um array vazio.
+
+Exemplo:
+
+```javascript
+const combinacao = gerarNumerosMega(6);
+console.log(combinacao);
+```
+
+## Estrutura
+
+- `index.html`: página mínima que carrega o script.
+- `script.js`: implementações e exemplos de uso no console.
 
 ## Testes
 
-Explique como executar os testes, se disponíveis.
-
-## Contribuição
-
-Descreva como enviar sugestões ou contribuições para o projeto.
-
-## Licença
-
-Informe a licença aplicável ao projeto.
+Não há testes automatizados configurados. Os exemplos no final de `script.js` demonstram chamadas válidas e inválidas.
